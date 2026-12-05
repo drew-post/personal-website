@@ -1,5 +1,7 @@
 <div class="tech-stack-labels">
-    <div class="tech-stack-labels__container" *ngFor="let tag of tags">
-        <div class="tech-stack-labels__content">{{ tag }}</div>
+  @for (tag of tags; track tag) {
+    <div class="tech-stack-labels__container">
+      <div class="tech-stack-labels__content">{{ tag }}</div>
     </div>
+  }
 </div>

@@ -7,7 +7,7 @@
     </div>
     <div class="personal-website__find-out-more-container">
       <p>Find the Github Repository for this project: <a class="personal-website__find-out-more-link"
-          href={{projectDetails.link}} target="_blank">here</a>.</p>
+      href={{projectDetails.link}} target="_blank">here</a>.</p>
     </div>
     <div class="personal-website__tech-stack-container">
       <pw-project-label [tags]="projectDetails.techDescription">
@@ -36,10 +36,12 @@
   <div class="personal-website__picture-container">
     <figure>
       <carousel [noPause]="false">
-        <slide *ngFor="let imagePath of projectDetails.imageArray">
-          <img src="{{imagePath}}" alt="GIF walkthrough of older version of my website"
-            style="display: flex; max-width: 600px; border: 2px solid var(--light-red);">
-        </slide>
+        @for (imagePath of projectDetails.imageArray; track imagePath) {
+          <slide>
+            <img src="{{imagePath}}" alt="GIF walkthrough of older version of my website"
+              style="display: flex; max-width: 600px; border: 2px solid var(--light-red);">
+          </slide>
+        }
       </carousel>
       <figcaption class="personal-website__source">Older implementation of the website</figcaption>
     </figure>

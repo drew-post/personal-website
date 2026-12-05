@@ -1,28 +1,32 @@
 <div class="home-page">
-    <div class="home-page__container">
-        <div class="home-page__picture-container-left">
-          <div *ngFor="let image of backgroundImages1">
-            <img class="home-page__picture" src="assets/images/{{image}}" alt="Personal pictures for the home page"/>
-          </div>
+  <div class="home-page__container">
+    <div class="home-page__picture-container-left">
+      @for (image of backgroundImages1; track image) {
+        <div>
+          <img class="home-page__picture" src="assets/images/{{image}}" alt="Personal pictures for the home page"/>
         </div>
-        <div class="home-page__text-container">
-            <div class="home-page__title-container">
-                <h1 class="home-page__title-first-word">Software</h1>
-                <h1 class="home-page__title">Engineer</h1>
-            </div>
-            <div class="home-page__sub-title-container">
-                <h2 class="home-page__sub-title-first">Based in</h2>
-                <h2 class="home-page__sub-title">Stockholm, Sweden</h2>
-            </div>
-            <div class="home-page__route-container">
-                <a class="home-page__about-route" routerLink="/about" routerLinkActive="active">About Me →</a>
-                <a class="home-page__work-route" routerLink="/projects" routerLinkActive="active">View Work →</a>
-            </div>
-        </div>
-        <div class="home-page__picture-container-right">
-          <div *ngFor="let image of backgroundImages2">
-            <img class="home-page__picture" src="assets/images/{{image}}" alt="Personal pictures for the home page"/>
-          </div>
-        </div>
+      }
     </div>
+    <div class="home-page__text-container">
+      <div class="home-page__title-container">
+        <h1 class="home-page__title-first-word">Software</h1>
+        <h1 class="home-page__title">Engineer</h1>
+      </div>
+      <div class="home-page__sub-title-container">
+        <h2 class="home-page__sub-title-first">Based in</h2>
+        <h2 class="home-page__sub-title">Stockholm, Sweden</h2>
+      </div>
+      <div class="home-page__route-container">
+        <a class="home-page__about-route" routerLink="/about" routerLinkActive="active">About Me →</a>
+        <a class="home-page__work-route" routerLink="/projects" routerLinkActive="active">View Work →</a>
+      </div>
+    </div>
+    <div class="home-page__picture-container-right">
+      @for (image of backgroundImages2; track image) {
+        <div>
+          <img class="home-page__picture" src="assets/images/{{image}}" alt="Personal pictures for the home page"/>
+        </div>
+      }
+    </div>
+  </div>
 </div>

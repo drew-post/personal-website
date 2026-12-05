@@ -1,12 +1,14 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FooterItem } from 'src/app/models/footerItem.model';
 
 @Component({
-  selector: 'pw-footer',
-  templateUrl: './footer.component.html',
-  styleUrls: ['./footer.component.scss']
+    selector: 'pw-footer',
+    templateUrl: './footer.component.html',
+    styleUrls: ['./footer.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
-export class FooterComponent implements OnInit {
+export class FooterComponent {
   footerItems: FooterItem[] = [
     {
       title: "LinkedIn",
@@ -19,10 +21,5 @@ export class FooterComponent implements OnInit {
       imagePath: "github"
     }
   ];
-
-  constructor() { }
-
-  ngOnInit(): void {
-  }
 
 }

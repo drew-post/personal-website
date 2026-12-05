@@ -1,10 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
 
 @Component({
-  selector: 'pw-meet-the-team',
-  templateUrl: './meet-the-team.component.html',
-  styleUrls: ['./meet-the-team.component.scss']
+    selector: 'pw-meet-the-team',
+    templateUrl: './meet-the-team.component.html',
+    styleUrls: ['./meet-the-team.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class MeetTheTeamComponent implements OnInit {
   projectDetails: ProjectDetailsItem = {

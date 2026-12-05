@@ -1,10 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
 
 @Component({
-  selector: 'pw-sygnomics-project',
-  templateUrl: './sygnomics.component.html',
-  styleUrls: ['./sygnomics.component.scss']
+    selector: 'pw-sygnomics-project',
+    templateUrl: './sygnomics.component.html',
+    styleUrls: ['./sygnomics.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class SygnomicsComponent implements OnInit {
 

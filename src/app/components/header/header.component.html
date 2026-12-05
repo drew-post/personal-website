@@ -5,11 +5,14 @@
         Drew Post
       </a>
     </li>
-    <li *ngFor="let headerItem of headerItems">
-      <a class="header__nav--link" routerLink="{{ headerItem.route }}"
-        routerLinkActive="active">
-        {{ headerItem.title }}
-      </a>
-    </li>
+
+    @for (headerItem of headerItems; track headerItem) {
+      <li>
+        <a class="header__nav--link" routerLink="{{ headerItem.route }}"
+          routerLinkActive="active">
+          {{ headerItem.title }}
+        </a>
+      </li>
+    }
   </ul>
 </nav>

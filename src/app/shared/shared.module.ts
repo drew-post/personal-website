@@ -9,10 +9,27 @@ import { HeaderComponent } from '../components/header/header.component';
 import { CarouselModule } from 'ngx-bootstrap/carousel';
 
 @NgModule({
-    imports:      [ CommonModule, RouterModule,
-      CarouselModule.forRoot() ],
-    declarations: [ FooterComponent, HeaderComponent, ComingSoonComponent, ProjectLabelComponent, NavButtonHeaderComponent ],
-    exports:      [ CommonModule, RouterModule,
-      CarouselModule, FooterComponent, HeaderComponent, ComingSoonComponent, ProjectLabelComponent, NavButtonHeaderComponent ]
+  imports: [
+    CommonModule,
+    RouterModule,
+    CarouselModule,
+    NavButtonHeaderComponent,
+  ],
+  declarations: [
+    FooterComponent,
+    HeaderComponent,
+    ComingSoonComponent,
+    ProjectLabelComponent,
+  ],
+  exports: [
+    CommonModule,
+    RouterModule,
+    CarouselModule,
+    FooterComponent,
+    HeaderComponent,
+    ComingSoonComponent,
+    ProjectLabelComponent,
+    NavButtonHeaderComponent,
+  ],
 })
-export class SharedModule { }
+export class SharedModule {}

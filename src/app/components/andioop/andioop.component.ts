@@ -1,10 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
 
 @Component({
-  selector: 'pw-and-i-oop',
-  templateUrl: './andioop.component.html',
-  styleUrls: ['./andioop.component.scss'],
+    selector: 'pw-and-i-oop',
+    templateUrl: './andioop.component.html',
+    styleUrls: ['./andioop.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class AndIOopComponent implements OnInit {
   projectDetails: ProjectDetailsItem = {
