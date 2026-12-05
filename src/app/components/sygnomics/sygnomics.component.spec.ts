@@ -8,9 +8,8 @@ describe('SygnomicsComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ SygnomicsComponent ]
-    })
-    .compileComponents();
+      imports: [SygnomicsComponent],
+    }).compileComponents();
   });
 
   beforeEach(() => {

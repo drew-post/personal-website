@@ -8,9 +8,8 @@ describe('AndioopComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ AndIOopComponent ]
-    })
-    .compileComponents();
+      imports: [AndIOopComponent],
+    }).compileComponents();
   });
 
   beforeEach(() => {

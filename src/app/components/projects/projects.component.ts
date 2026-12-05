@@ -1,45 +1,16 @@
-import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
-import { ProjectItem } from 'src/app/models/projectItem.model';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { ProjectItem } from 'src/app/models/project-item.model';
+import { RouterLinkActive, RouterLink } from '@angular/router';
+import { ProjectLabelComponent } from '../common/project-label/project-label.component';
+import { PROJECTS } from 'src/app/consts/projects.const';
 
 @Component({
-    selector: 'pw-my-projects',
-    templateUrl: './projects.component.html',
-    styleUrls: ['./projects.component.scss'],
-    changeDetection: ChangeDetectionStrategy.Eager,
-    standalone: false
+  selector: 'pw-my-projects',
+  templateUrl: './projects.component.html',
+  styleUrls: ['./projects.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [RouterLinkActive, RouterLink, ProjectLabelComponent],
 })
-export class ProjectsComponent implements OnInit {
-
-  projectItems: ProjectItem[] = [
-    {
-      title: "Sygnomics Internship Project",
-      route: "sygnomics",
-      tags: ["React", "Typescript", "Node.js"],
-      imagePath: "sygnomics.jpg"
-    },
-    {
-      title: "My Personal Website",
-      route: "personalwebsite",
-      tags: ["Angular", "Typescript", "Github Pages"],
-      imagePath: "personalWebsite.jpg"
-    },
-    {
-      title: "andioop Discord Bot",
-      route: "andioop",
-      tags: ["Javascript", "Discord.js", "Node.js"],
-      imagePath: "andIOopInfo.jpg"
-    },
-    {
-      title: "Meet the Team Project",
-      route: "meettheteam",
-      tags: ["Angular", "Typescript"],
-      imagePath: "meetTheTeamHomepage.jpg"
-    },
-  ]
-
-  constructor() { }
-
-  ngOnInit(): void {
-  }
-
+export class ProjectsComponent {
+  protected readonly projects = PROJECTS;
 }

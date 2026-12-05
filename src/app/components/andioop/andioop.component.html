@@ -6,12 +6,12 @@
       <h2 class="and-i-oop__title-second"> Discord Bot</h2>
     </div>
     <div class="and-i-oop__find-out-more-container">
-      <p>Find the Github Repository for this project: <a class="and-i-oop__find-out-more-link" href={{projectDetails.link}} target="_blank">here</a>.</p>
+      <p>Find the Github Repository for this project: <a class="and-i-oop__find-out-more-link" href={{projectDetails?.link}} target="_blank">here</a>.</p>
     </div>
     <div class="and-i-oop__tech-stack-container">
       <pw-project-label
         [title]="'Tech Stack'"
-        [tags]="projectDetails.techDescription"
+        [tags]="projectDetails?.techDescription"
         >
       </pw-project-label>
     </div>
@@ -27,7 +27,7 @@
   <div class="and-i-oop__picture-container">
     <figure>
       <carousel [noPause]="false" [pauseOnFocus]="true" [isAnimated]="true">
-        @for (imagePath of projectDetails.imageArray; track imagePath) {
+        @for (imagePath of projectDetails?.imageArray; track imagePath) {
           <slide>
             <img src="{{imagePath}}" alt="Information about the bot and GIFs of example commands" style="display: flex; max-width: 800px; border: 2px solid var(--sage-green);">
           </slide>

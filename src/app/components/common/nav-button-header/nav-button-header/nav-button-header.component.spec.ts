@@ -7,9 +7,8 @@ describe('NavButtonHeaderComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ NavButtonHeaderComponent ]
-    })
-    .compileComponents();
+      imports: [NavButtonHeaderComponent],
+    }).compileComponents();
   });
 
   beforeEach(() => {

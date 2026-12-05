@@ -1,4 +1,4 @@
-<pw-nav-button-header [previousRoute]="'../'" [nextRoute]="'../personalwebsite'"></pw-nav-button-header>
+<pw-nav-button-header [previousRoute]="'../'" [nextRoute]="'../personal-website'"></pw-nav-button-header>
 <div class="sygnomics">
   <div class="sygnomics__text-container">
     <div class="sygnomics__title-container">
@@ -6,11 +6,11 @@
       <h2 class="sygnomics__title-second">Sygnomics Internship Project</h2>
     </div>
     <div class="sygnomics__find-out-more-container">
-      <p>Find out more detailed information about this project in <a class="sygnomics__find-out-more-link" href={{projectDetails.link}} target="_blank">this</a> case study on the Slalom Build website.</p>
+      <p>Find out more detailed information about this project in <a class="sygnomics__find-out-more-link" href={{projectDetails?.link}} target="_blank">this</a> case study on the Slalom Build website.</p>
     </div>
     <div class="sygnomics__tech-stack-container">
       <pw-project-label
-        [tags]="projectDetails.techDescription"
+        [tags]="projectDetails?.techDescription"
         >
       </pw-project-label>
     </div>
@@ -27,13 +27,13 @@
   <div class="sygnomics__picture-container">
     <figure>
       <carousel [noPause]="false">
-        @for (imagePath of projectDetails.imageArray; track imagePath) {
+        @for (imagePath of projectDetails?.imageArray; track imagePath) {
           <slide>
             <img src="{{imagePath}}" alt="Photo of Sygnomics app on a tablet" style="display: flex; max-width: 800px; border: 2px solid var(--light-blue);">
           </slide>
         }
       </carousel>
-      <figcaption class="sygnomics__source">Image by Slalom Build via <a class="sygnomics__source-link" href={{projectDetails.link}} target="_blank">website</a>.</figcaption>
+      <figcaption class="sygnomics__source">Image by Slalom Build via <a class="sygnomics__source-link" href={{projectDetails?.link}} target="_blank">website</a>.</figcaption>
     </figure>
   </div>
 </div>

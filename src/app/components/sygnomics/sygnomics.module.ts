@@ -1,16 +1,9 @@
 import { NgModule } from '@angular/core';
-import { SharedModule } from 'src/app/shared/shared.module';
+
 import { SygnomicsRoutingModule } from './sygnomics-routing.module';
 import { SygnomicsComponent } from './sygnomics.component';
 
 @NgModule({
-  imports: [
-    SygnomicsRoutingModule,
-    SharedModule
-  ],
-  declarations: [
-    SygnomicsComponent
-  ],
+  imports: [SygnomicsRoutingModule, SygnomicsComponent],
 })
-
-export class SygnomicsModule { }
+export class SygnomicsModule {}

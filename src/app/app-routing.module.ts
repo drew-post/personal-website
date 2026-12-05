@@ -19,11 +19,11 @@ const routes: Routes = [
     loadChildren: () => import('./components/andioop/andioop.module').then(m => m.AndIOopModule)
   },
   {
-    path: 'projects/meettheteam',
+    path: 'projects/meet-the-team',
     loadChildren: () => import('./components/meet-the-team/meet-the-team.module').then(m => m.MeetTheTeamModule),
   },
   {
-    path: 'projects/personalwebsite',
+    path: 'projects/personal-website',
     loadChildren: () => import('./components/personal-website/personal-website.module').then(m => m.PersonalWebsiteModule),
   },
   {

@@ -1,19 +1,23 @@
 import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
-import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
+import { ProjectDetailsItem } from 'src/app/models/project-details-item.model';
+import { NavButtonHeaderComponent } from '../common/nav-button-header/nav-button-header/nav-button-header.component';
+import { ProjectLabelComponent } from '../common/project-label/project-label.component';
+import { CarouselComponent, SlideComponent } from 'ngx-bootstrap/carousel';
+import { ProjectItem } from 'src/app/models/project-item.model';
+import { PROJECTS } from 'src/app/consts/projects.const';
 
 @Component({
-    selector: 'pw-sygnomics-project',
-    templateUrl: './sygnomics.component.html',
-    styleUrls: ['./sygnomics.component.scss'],
-    changeDetection: ChangeDetectionStrategy.OnPush,
-    standalone: false
+  selector: 'pw-sygnomics-project',
+  templateUrl: './sygnomics.component.html',
+  styleUrls: ['./sygnomics.component.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [
+    NavButtonHeaderComponent,
+    ProjectLabelComponent,
+    CarouselComponent,
+    SlideComponent,
+  ],
 })
 export class SygnomicsComponent {
-
-  protected readonly projectDetails: ProjectDetailsItem = {
-    title: "Slalom Build: Sygnomics Internship Project",
-    techDescription: ['React', 'Node.js', 'TypeScript', 'Amazon DynamoDB', 'Amazon Simple Storage Service (Amazon S3)', 'AWS Lambda', 'Amazon CloudFront', 'Amazon Cognito'],
-    link: "https://www.slalombuild.com/our-work/sygnomics",
-    imageArray: [ 'assets/images/sygnomics.jpg']
-  }
+  protected readonly projectDetails: ProjectDetailsItem | undefined = PROJECTS.find((project) => project.route === 'sygnomics')?.details;
 }

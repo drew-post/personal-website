@@ -8,9 +8,8 @@ describe('ProjectLabelComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ ProjectLabelComponent ]
-    })
-    .compileComponents();
+      imports: [ProjectLabelComponent],
+    }).compileComponents();
   });
 
   beforeEach(() => {

@@ -8,9 +8,8 @@ describe('MainPageComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ HomePageComponent ]
-    })
-    .compileComponents();
+      imports: [HomePageComponent],
+    }).compileComponents();
   });
 
   beforeEach(() => {

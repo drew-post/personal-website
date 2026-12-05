@@ -1,22 +1,22 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
+import { ProjectDetailsItem } from 'src/app/models/project-details-item.model';
+import { NavButtonHeaderComponent } from '../common/nav-button-header/nav-button-header/nav-button-header.component';
+import { ProjectLabelComponent } from '../common/project-label/project-label.component';
+import { CarouselComponent, SlideComponent } from 'ngx-bootstrap/carousel';
+import { PROJECTS } from 'src/app/consts/projects.const';
 
 @Component({
-    selector: 'pw-meet-the-team',
-    templateUrl: './meet-the-team.component.html',
-    styleUrls: ['./meet-the-team.component.scss'],
-    changeDetection: ChangeDetectionStrategy.OnPush,
-    standalone: false
+  selector: 'pw-meet-the-team',
+  templateUrl: './meet-the-team.component.html',
+  styleUrls: ['./meet-the-team.component.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [
+    NavButtonHeaderComponent,
+    ProjectLabelComponent,
+    CarouselComponent,
+    SlideComponent,
+  ],
 })
 export class MeetTheTeamComponent {
-  protected readonly projectDetails: ProjectDetailsItem = {
-    title: 'Meet The Team Project',
-    techDescription: ['Angular', 'TypeScript'],
-    imageArray: [
-      'assets/images/meet-the-team-view.gif',
-      'assets/images/meet-the-team-search.gif',
-      'assets/images/meet-the-team-sort.gif'
-    ],
-    link: 'https://github.com/drew-post/meet-the-team'
-  };
+  protected readonly projectDetails: ProjectDetailsItem | undefined = PROJECTS.find((project) => project.route === 'meet-the-team')?.details;
 }

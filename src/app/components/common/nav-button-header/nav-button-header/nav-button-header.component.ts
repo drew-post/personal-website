@@ -1,4 +1,4 @@
-import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -10,7 +10,7 @@ import { RouterLink } from '@angular/router';
     standalone: true
 })
 export class NavButtonHeaderComponent {
-  @Input() previousRoute?: String = '';
-  @Input() nextRoute?: String = '';
+  readonly previousRoute = input<string>('');
+  readonly nextRoute = input<string>('');
 
 }

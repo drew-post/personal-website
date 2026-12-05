@@ -1,24 +1,22 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
+import { ProjectDetailsItem } from 'src/app/models/project-details-item.model';
+import { NavButtonHeaderComponent } from '../common/nav-button-header/nav-button-header/nav-button-header.component';
+import { ProjectLabelComponent } from '../common/project-label/project-label.component';
+import { CarouselComponent, SlideComponent } from 'ngx-bootstrap/carousel';
+import { PROJECTS } from 'src/app/consts/projects.const';
 
 @Component({
-    selector: 'pw-and-i-oop',
-    templateUrl: './andioop.component.html',
-    styleUrls: ['./andioop.component.scss'],
-    changeDetection: ChangeDetectionStrategy.Eager,
-    standalone: false
+  selector: 'pw-and-i-oop',
+  templateUrl: './andioop.component.html',
+  styleUrls: ['./andioop.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [
+    NavButtonHeaderComponent,
+    ProjectLabelComponent,
+    CarouselComponent,
+    SlideComponent,
+  ],
 })
 export class AndIOopComponent {
-  protected readonly projectDetails: ProjectDetailsItem = {
-    title: 'andIOop Discord Bot',
-    techDescription: ['Discord.js', 'Javascript', 'Node.js'],
-    imageArray: [
-      'assets/images/andioop-info.jpg',
-      'assets/images/andioop-help.jpg','assets/images/andioop-avatar.gif',
-      'assets/images/andioop-cat-fact.gif',
-      'assets/images/andioop-random-dog.gif',
-      'assets/images/andioop-vine.gif'
-    ],
-    link: 'https://github.com/drew-post/andioop'
-  };
+  protected readonly projectDetails: ProjectDetailsItem | undefined = PROJECTS.find((project) => project.route === 'andioop')?.details;
 }

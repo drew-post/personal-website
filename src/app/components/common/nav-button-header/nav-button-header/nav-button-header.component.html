@@ -1,14 +1,14 @@
 <div class="nav-header-buttons">
-  @if (previousRoute) {
+  @if (previousRoute()) {
     <div class="nav-header-buttons__prev-container">
-      <a class="nav-header-buttons__prev-button" routerLink="{{previousRoute}}"> ← Previous
+      <a class="nav-header-buttons__prev-button" routerLink="{{previousRoute()}}"> ← Previous
       </a>
     </div>
   }
 
-  @if (nextRoute) {
+  @if (nextRoute()) {
     <div class="nav-header-buttons__next-container">
-      <a class="nav-header-buttons__next-button" routerLink="{{nextRoute}}"> Next →
+      <a class="nav-header-buttons__next-button" routerLink="{{nextRoute()}}"> Next →
       </a>
     </div>
   }
