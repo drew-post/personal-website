@@ -1,4 +1,4 @@
-import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
 
 @Component({
@@ -8,21 +8,17 @@ import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
     changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
-export class AndIOopComponent implements OnInit {
-  projectDetails: ProjectDetailsItem = {
+export class AndIOopComponent {
+  protected readonly projectDetails: ProjectDetailsItem = {
     title: 'andIOop Discord Bot',
     techDescription: ['Discord.js', 'Javascript', 'Node.js'],
     imageArray: [
-      'assets/images/andIOopInfo.jpg',
-      'assets/images/andIOopHelp.jpg','assets/images/andIOopAvatar.gif',
-      'assets/images/andIOopCatFact.gif',
-      'assets/images/andIOopRandomDog.gif',
-      'assets/images/andIOopVine.gif'
+      'assets/images/andioop-info.jpg',
+      'assets/images/andioop-help.jpg','assets/images/andioop-avatar.gif',
+      'assets/images/andioop-cat-fact.gif',
+      'assets/images/andioop-random-dog.gif',
+      'assets/images/andioop-vine.gif'
     ],
     link: 'https://github.com/drew-post/andioop'
   };
-
-  constructor() {}
-
-  ngOnInit(): void {}
 }

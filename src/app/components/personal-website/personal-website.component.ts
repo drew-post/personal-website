@@ -1,25 +1,19 @@
-import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ProjectDetailsItem } from 'src/app/models/projectDetailsItem.model';
 
 @Component({
     selector: 'pw-personal-website',
     templateUrl: './personal-website.component.html',
     styleUrls: ['./personal-website.component.scss'],
-    changeDetection: ChangeDetectionStrategy.Eager,
+    changeDetection: ChangeDetectionStrategy.OnPush,
     standalone: false
 })
-export class PersonalWebsiteComponent implements OnInit {
+export class PersonalWebsiteComponent {
 
-  projectDetails: ProjectDetailsItem = {
+  protected readonly projectDetails: ProjectDetailsItem = {
     title: "My Personal Website",
     techDescription: ['Angular', 'Typescript', 'Github Pages'],
-    imageArray: [ 'assets/images/personalWebsiteTour.gif' ],
+    imageArray: [ 'assets/images/personal-website-tour.gif' ],
     link: 'https://github.com/drew-post/personal-website'
   }
-
-  constructor() { }
-
-  ngOnInit(): void {
-  }
-
 }
