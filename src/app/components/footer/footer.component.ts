@@ -5,10 +5,10 @@ import { FooterItem } from 'src/app/models/footer-item.model';
   selector: 'pw-footer',
   templateUrl: './footer.component.html',
   styleUrls: ['./footer.component.scss'],
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class FooterComponent {
-  footerItems: FooterItem[] = [
+  protected readonly footerItems: FooterItem[] = [
     {
       title: 'LinkedIn',
       link: 'https://www.linkedin.com/in/drew-post',

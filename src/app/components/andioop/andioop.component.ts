@@ -9,7 +9,7 @@ import { PROJECTS } from 'src/app/consts/projects.const';
   selector: 'pw-and-i-oop',
   templateUrl: './andioop.component.html',
   styleUrls: ['./andioop.component.scss'],
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [
     NavButtonHeaderComponent,
     ProjectLabelComponent,

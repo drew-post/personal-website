@@ -1,15 +1,15 @@
-import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
   selector: 'pw-home-page',
   templateUrl: './home-page.component.html',
   styleUrls: ['./home-page.component.scss'],
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [RouterLink, RouterLinkActive],
 })
-export class HomePageComponent implements OnInit {
-  backgroundImages1: String[] = [
+export class HomePageComponent {
+  protected readonly backgroundImages1: string[] = [
     'homepage-1.png',
     'homepage-2.png',
     'homepage-3.png',
@@ -17,7 +17,7 @@ export class HomePageComponent implements OnInit {
     'homepage-5.png',
     'homepage-6.png',
   ];
-  backgroundImages2: String[] = [
+  protected readonly backgroundImages2: string[] = [
     'homepage-7.png',
     'homepage-8.png',
     'homepage-9.png',
@@ -25,8 +25,4 @@ export class HomePageComponent implements OnInit {
     'homepage-11.png',
     'homepage-12.png',
   ];
-
-  constructor() {}
-
-  ngOnInit(): void {}
 }

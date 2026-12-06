@@ -6,7 +6,7 @@ import { RouterLink } from '@angular/router';
     templateUrl: './nav-button-header.component.html',
     styleUrls: ['./nav-button-header.component.scss'],
     imports: [RouterLink],
-    changeDetection: ChangeDetectionStrategy.Eager,
+    changeDetection: ChangeDetectionStrategy.OnPush,
     standalone: true
 })
 export class NavButtonHeaderComponent {
