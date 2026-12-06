@@ -3,22 +3,22 @@
 
     a:link {
         text-decoration: none;
-        color: var(--black);
+        color: var(--primary-text);
     }
 
     a:visited {
         text-decoration: none;
-        color: var(--black);
+        color: var(--primary-text);
     }
 
     a:hover {
         text-decoration: none;
-        color: var(--black);
+        color: var(--primary-text);
     }
 
     a:active {
         text-decoration: none;
-        color: var(--black);
+        color: var(--primary-text);
     }
 
     &__container {
@@ -41,7 +41,7 @@
       opacity: 1;
       border-radius: 5%;
       overflow: hidden;
-      background-color: var(--card-color);
+      background-color: var(--chocolate-brown);
       margin-bottom: 35px;
       transition: all .3s ease-in-out;
       border: transparent;
@@ -60,10 +60,6 @@
       border-radius: 5%;
     }
 
-    &__image:hover {
-      opacity: 0.7;
-    }
-
     &__info {
       padding-top: 10px;
       text-align: left;
@@ -72,17 +68,12 @@
     &__title-text {
         padding: 15px 0;
         font-family: 'Poppins', sans-serif;
+        color: var(--inverse-text);
         font-size: 18px;
         font-weight: 500;
         font-style: italic;
         margin-left: 5px;
     }
-
-    &__title-text:hover {
-        font-family: 'Lora', sans-serif;
-        font-size: 20px;
-    }
-
 
     @media screen and (max-width: 768px) {
         padding: 30px 32px 30px 32px;

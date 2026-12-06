@@ -1,30 +1,36 @@
 @use "bootstrap/scss/bootstrap";
 
 * {
-    font-family: 'Lora', serif;
-    font-family: 'Poppins', sans-serif;
+  font-family: "Lora", serif;
+  font-family: "Poppins", sans-serif;
 }
 
 html {
-  background-color: var(--white);
+  background-color: var(--background);
 }
 
-html, body, h1, h2, p, div, button {
-    padding: 0;
-    margin: 0;
+html,
+body,
+h1,
+h2,
+p,
+div,
+button {
+  padding: 0;
+  margin: 0;
 }
 
-:root{
-    --tag-color: #CCCEC8;
-    --card-color: #F0EFEB;
-    --white: #FFFFFF;
-    --black: #000000;
-    --sage-green: #6D8B74;
-    --green: #445A26;
-    --gray-blue: #DADFE5;
-    --beige: #C7B9A0;
-    --red: #970706;
-    --light-red: #D58589;
-    --light-blue: #487EB5;
-    --brown: #9B7B63;
+:root {
+  --background: #ffffff;
+  --primary-text: #1A0203;
+  --inverse-text: #efebeb;
+  --magenta: #8d1a30;
+  --dark-brown: #290301;
+  --chartreuse: #afa533;
+  --burgundy: #421102;
+  --sky-blue: #cedbfe;
+  --burnt-orange: #922c08;
+  --purple: #6a3c55;
+  --plum: #30011e;
+  --chocolate-brown: #351308;
 }

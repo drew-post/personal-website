@@ -29,7 +29,7 @@
       <carousel [noPause]="false">
         @for (imagePath of projectDetails?.imageArray; track imagePath) {
           <slide>
-            <img src="{{imagePath}}" alt="Photo of Sygnomics app on a tablet" style="display: flex; max-width: 800px; border: 2px solid var(--light-blue);">
+            <img src="{{imagePath}}" alt="Photo of Sygnomics app on a tablet" style="display: flex; max-width: 800px;">
           </slide>
         }
       </carousel>

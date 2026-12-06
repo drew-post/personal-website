@@ -23,7 +23,6 @@
     width: 225px;
     position: relative;
     border-radius: 50%;
-    border: 2px solid var(--green);
     transition: ease-in-out 0.2s;
   }
 
@@ -52,7 +51,7 @@
     font-style: italic;
     padding-right: 10px;
     text-decoration: underline dotted;
-    text-decoration-color: var(--sage-green);
+    text-decoration-color: var(--chartreuse);
     text-decoration-thickness: 6px;
   }
 
@@ -63,7 +62,7 @@
     font-weight: 700;
     font-style: italic;
     text-decoration: underline;
-    text-decoration-color: var(--gray-blue);
+    text-decoration-color: var(--sky-blue);
     text-decoration-thickness: 6px;
   }
 
@@ -79,25 +78,25 @@
 
     &--wavy {
       text-decoration: underline wavy;
-      text-decoration-color: var(--light-red);
+      text-decoration-color: var(--burnt-orange);
       text-decoration-thickness: 2px;
     }
 
     &--underline {
       text-decoration: underline;
-      text-decoration-color: var(--gray-blue);
+      text-decoration-color: var(--chartreuse);
       text-decoration-thickness: 3px;
     }
 
     &--dot {
       text-decoration: underline dotted;
-      text-decoration-color: var(--sage-green);
+      text-decoration-color: var(--sky-blue);
       text-decoration-thickness: 3px;
     }
 
     &--dash {
       text-decoration: underline dashed;
-      text-decoration-color: var(--beige);
+      text-decoration-color: var(--plum);
       text-decoration-thickness: 3px;
     }
   }

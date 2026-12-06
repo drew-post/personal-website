@@ -25,7 +25,7 @@
       font-size: 30px;
       font-style: italic;
       text-decoration: underline dotted;
-      text-decoration-color: var(--brown);
+      text-decoration-color: var(--chocolate-brown);
       text-decoration-thickness: 4px;
   }
 
@@ -34,7 +34,7 @@
       font-size: 28px;
       font-style: italic;
       text-decoration: underline;
-      text-decoration-color: var(--beige);
+      text-decoration-color: var(--magenta);
       text-decoration-thickness: 4px;
       padding-right: 9px;
   }
@@ -48,9 +48,9 @@
 }
 
   &__find-out-more-link {
-    color: var(--brown);
+    color: var(--chartreuse);
     text-decoration: underline;
-    text-decoration-color: var(--brown);
+    text-decoration-color: var(--chartreuse);
     text-decoration-thickness: 3px;
   }
 

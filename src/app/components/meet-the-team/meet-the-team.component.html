@@ -28,7 +28,7 @@
       <carousel [noPause]="false" [isAnimated]="true">
         @for (imagePath of projectDetails?.imageArray; track imagePath) {
           <slide>
-            <img src="{{imagePath}}" alt="GIFs demonstrating the app's functionality" style="display: flex; max-width: 650px; border: 2px solid var(--brown);">
+            <img src="{{imagePath}}" alt="GIFs demonstrating the app's functionality" style="display: flex; max-width: 650px;">
           </slide>
         }
       </carousel>
