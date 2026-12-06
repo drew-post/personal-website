@@ -13,7 +13,7 @@
 
   &__nav {
     &--title {
-      color: var(--black);
+      color: var(--primary-text);
       font-family: "Poppins", sans-serif;
       font-weight: 700;
       font-style: italic;
@@ -33,7 +33,7 @@
     }
 
     &--link {
-      color: var(--black);
+      color: var(--primary-text);
       text-align: center;
       text-decoration: none;
       padding-right: 25px;
